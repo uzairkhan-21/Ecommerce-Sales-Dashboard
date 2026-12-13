@@ -1,0 +1,36 @@
+{
+  "shape": [
+    9994,
+    22
+  ],
+  "columns": [
+    "Row ID",
+    "Order ID",
+    "Year",
+    "Order Date",
+    "Ship Date",
+    "Ship Mode",
+    "Customer ID",
+    "Customer Name",
+    "Segment",
+    "Country",
+    "City",
+    "State",
+    "Postal Code",
+    "Region",
+    "Product ID",
+    "Category",
+    "Sub-Category",
+    "Product Name",
+    "Sales",
+    "Quantity",
+    "Discount",
+    "Profit"
+  ],
+  "date_min": "2011-01-04",
+  "date_max": "2014-12-31",
+  "unique_orders": 5009,
+  "total_sales": 2297200.86,
+  "total_profit": 286397.02,
+  "negative_profit_rows": 1871
+}

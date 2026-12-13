@@ -1,0 +1,30 @@
+{
+  "source_file": "Ecommerce Sales Analysis.xlsx",
+  "source_sheet": "Data",
+  "rows_before": 9994,
+  "columns": 22,
+  "exact_duplicates_removed": 0,
+  "missing_values_before": 0,
+  "missing_values_after": 0,
+  "rows_after": 9994,
+  "date_columns_converted": [
+    "Order Date",
+    "Ship Date"
+  ],
+  "numeric_columns_checked": [
+    "Year",
+    "Postal Code",
+    "Quantity",
+    "Sales",
+    "Discount",
+    "Profit"
+  ],
+  "notes": [
+    "Original workbook is preserved in data/raw.",
+    "Text columns were trimmed to remove leading/trailing whitespace.",
+    "Date and numeric columns were converted to appropriate data types.",
+    "No missing values or exact duplicate rows were found in the supplied Data worksheet.",
+    "Negative Profit values were retained because they can represent genuine business losses.",
+    "The original 'layout' worksheet was preserved in the raw workbook; analysis uses the 'Data' worksheet."
+  ]
+}
